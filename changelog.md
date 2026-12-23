@@ -1,3 +1,9 @@
+## 0.12.0
+
+Upgrade to Micronaut platform 5.2.11 and Gradle 9.9.4, and run controllers on virtual threads
+(`thread-selection: AUTO`), so a slow downstream call no longer holds up other requests on the instance. Libraries
+aligned with the platform: micronaut-security-utils 4.0.1. Upgraded gson 2.15.0.
+
 ## 0.11.0
 
 Trust only auth's published key set for access tokens (micronaut-security-utils 4.0.0): tokens signed with the former
