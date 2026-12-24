@@ -1,6 +1,6 @@
 runtime: java25
 service: chat
-entrypoint: java -jar chat-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar chat-all.jar
 handlers:
   - url: /.*
     secure: always
